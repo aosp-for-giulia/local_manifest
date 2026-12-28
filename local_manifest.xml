@@ -28,7 +28,7 @@
   <project name="yaap/vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" revision="sixteen" remote="github" />
 
   <!-- Extras -->
-  <project name="Lunaris-AOSP/vendor_lunaris-priv_keys" path="vendor/lunaris-priv/keys" revision="test" remote="github" />
+  <project name="Lunaris-AOSP/vendor_lunaris-priv_keys" path="vendor/lunaris-priv/keys" revision="16.2" remote="github" />
   <project name="aosp-for-giulia/proprietary_vendor_sony_dolby" path="vendor/sony/dolby" revision="16" remote="github" />
   <project name="aosp-for-giulia/android_packages_apps_LunarisDolby" path="packages/apps/LunarisDolby" revision="16" remote="github" />
   <project name="aosp-for-giulia/vendor_oneplus_ir" path="vendor/oneplus/ir" revision="16" remote="github" />
